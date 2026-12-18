@@ -19,9 +19,9 @@
 .final h2{margin:0 0 .3em;font-size:1.5rem}
 .final p{color:#b8c4da;margin:0 0 1.2em}
 .box{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:.95rem}
-@media (max-width:620px){header nav{order:3;flex-basis:100%;gap:2px 14px;font-size:.92rem}}
+
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-header nav a{padding:12px 0}
+
 header .lang{padding:11px 14px}
 a:focus-visible,.cta:focus-visible{outline:3px solid #66e4d0;outline-offset:3px}
 @media (max-width:620px){.hero{padding:40px 16px 48px}.hero p.sub{font-size:1.05rem}}

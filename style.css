@@ -24,3 +24,14 @@ th{background:var(--soft)}
 li{margin:.3em 0}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding-block:18px 32px}
 @media (max-width:520px){body{font-size:16px}th,td{padding:6px}}
+header{position:relative}
+.mt{position:absolute;opacity:0;width:1px;height:1px}
+.burger{order:3;display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 10px;cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.burger i{display:block;height:2px;background:var(--fg);border-radius:2px}
+.mt:focus-visible+.burger{outline:2px solid var(--accent)}
+header nav{display:none;position:absolute;top:100%;inset-inline-end:0;z-index:50;flex-direction:column;flex-wrap:nowrap;flex:none;min-width:220px;gap:0;padding:8px 18px;background:var(--soft);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.mt:checked~nav{display:flex}
+header nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+header nav a:last-child{border-bottom:0}
+.lang{order:2}
+.brand{flex:1}
