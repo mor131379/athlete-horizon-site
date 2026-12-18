@@ -33,5 +33,14 @@ header nav{display:none;position:absolute;top:100%;inset-inline-end:0;z-index:50
 .mt:checked~nav{display:flex}
 header nav a{padding:12px 0;border-bottom:1px solid var(--line)}
 header nav a:last-child{border-bottom:0}
-.lang{order:2}
+
 .brand{flex:1}
+details.lang{position:relative;order:2;padding:0;border:0}
+details.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--fg);font-size:.95rem}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang summary::after{content:"▾";color:var(--muted);font-size:.8rem}
+.langmenu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;z-index:60;min-width:180px;padding:6px 14px;background:var(--soft);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.langmenu a{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);color:var(--fg);text-decoration:none}
+.langmenu a:last-child{border-bottom:0}
+.langmenu a[aria-current]{color:var(--accent)}
+.langmenu img,details.lang summary img{border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
