@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3VJ7FRRX8V.app.athletehorizon"],
+        "components": [
+          { "/": "/post/*" },
+          { "/": "/job/*" },
+          { "/": "/p/*" }
+        ]
+      }
+    ]
+  }
+}
