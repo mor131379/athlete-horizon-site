@@ -1,5 +1,126 @@
-/*
+/
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/index.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/index.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/ar/
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/ar/index.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/es/
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/es/index.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/pt/
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/pt/index.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/fr/
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/fr/index.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://athletehorizon.goatcounter.com; script-src 'self' https://gc.zgo.at; connect-src https://athletehorizon.goatcounter.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/privacy.html
   Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/terms.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/support.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/child-safety.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/delete-account.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/privacy.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/terms.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/support.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/child-safety.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/he/delete-account.html
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/img/*
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/*.css
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/track.js
+  Content-Type: application/javascript
+  Cache-Control: public, max-age=3600
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
 
