@@ -44,3 +44,8 @@ details.lang summary::after{content:"▾";color:var(--muted);font-size:.8rem}
 .langmenu a:last-child{border-bottom:0}
 .langmenu a[aria-current]{color:var(--accent)}
 .langmenu img,details.lang summary img{border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+
+.social{display:flex;gap:14px;justify-content:center;margin:0 0 12px}
+.social a{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:12px;color:var(--fg)}
+.social a:hover{border-color:#66e4d0;color:#66e4d0}
+.social a:focus-visible{outline:3px solid #66e4d0;outline-offset:3px}
